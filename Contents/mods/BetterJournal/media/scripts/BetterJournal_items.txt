@@ -1,0 +1,59 @@
+module BetterJournal
+{
+    imports
+    {
+        Base
+    }
+
+    item JournalBlack
+    {
+        DisplayCategory = Literature,
+        Weight = 0.3,
+        Type = Literature,
+        DisplayName = Black Journal,
+        Icon = BetterJournal_JournalBlack,
+        CanBeWrite = true,
+        PageToWrite = 40,
+        StaticModel = Newspaper,
+        WorldStaticModel = EmptyBetterJournalBlack,
+    }
+
+    item JournalBrown
+    {
+        DisplayCategory = Literature,
+        Weight = 0.3,
+        Type = Literature,
+        DisplayName = Brown Journal,
+        Icon = BetterJournal_JournalBrown,
+        CanBeWrite = true,
+        PageToWrite = 40,
+        StaticModel = Newspaper,
+        WorldStaticModel = EmptyBetterJournalBrown,
+    }
+
+    item SpringJournalBlack
+    {
+        DisplayCategory = Literature,
+        Weight = 0.35,
+        Type = Literature,
+        DisplayName = Black Spiral Journal,
+        Icon = BetterJournal_SpringJournalBlack,
+        CanBeWrite = true,
+        PageToWrite = 40,
+        StaticModel = Newspaper,
+        WorldStaticModel = EmptyBetterJournalBlack,
+    }
+
+    item SpringJournalBrown
+    {
+        DisplayCategory = Literature,
+        Weight = 0.35,
+        Type = Literature,
+        DisplayName = Brown Spiral Journal,
+        Icon = BetterJournal_SpringJournalBrown,
+        CanBeWrite = true,
+        PageToWrite = 40,
+        StaticModel = Newspaper,
+        WorldStaticModel = EmptyBetterJournalBrown,
+    }
+}

@@ -1,0 +1,18 @@
+module Base
+{
+
+	model EmptyBetterJournalBlack
+	{
+		mesh = WorldItems/EmptyNotebook,
+		texture = WorldItems/EmptyBetterJournalBlack,
+		scale = 0.6,
+	}
+
+	model EmptyBetterJournalBrown
+	{
+		mesh = WorldItems/EmptyNotebook,
+		texture = WorldItems/EmptyBetterJournalBrown,
+		scale = 0.6,
+	}
+
+}

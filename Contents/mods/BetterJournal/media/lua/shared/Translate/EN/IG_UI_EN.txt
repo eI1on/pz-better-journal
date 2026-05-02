@@ -1,0 +1,15 @@
+IGUI_EN = {
+    IGUI_BetterJournal_Export = "Export",
+    IGUI_BetterJournal_Import = "Import",
+    IGUI_BetterJournal_PreviousPage = "Previous page",
+    IGUI_BetterJournal_NextPage = "Next page",
+    IGUI_BetterJournal_Exported = "Exported journal to %1",
+    IGUI_BetterJournal_Imported = "Imported journal from %1",
+    IGUI_BetterJournal_ImportMissing = "No import file found: %1",
+    IGUI_BetterJournal_Clear = "Clear",
+    IGUI_BetterJournal_Lock = "Lock",
+    IGUI_BetterJournal_Unlock = "Unlock",
+    IGUI_BetterJournal_LeftInk = "Left Ink",
+    IGUI_BetterJournal_RightInk = "Right Ink",
+    IGUI_BetterJournal_Font = "Text Font",
+}
