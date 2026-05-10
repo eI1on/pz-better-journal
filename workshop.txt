@@ -1,12 +1,17 @@
 version=1
-id=
+id=3723402329
 title=[B41] Better Journal
 description=[h1]Better Journal[/h1]
-description=A cleaner, more immersive journal system, made for players who want their written notes to feel like an actual survivor journal instead of a plain text box.
+description=A cleaner, more immersive journal system, made for players who want their written notes to feel like an actual survivor journal instead of a plain text box. You open journals from the items in-world; the reader and writer UI use [b]ElyonLib[/b] for theming and shared interface building blocks (this mod does not register a Dock Menu entry).
+description=
+description=[h2]Requirements[/h2]
+description=[list]
+description=[*][b]ElyonLib[/b] - load before Better Journal. It supplies the themed panels, typography/layout helpers, and client utilities behind the two-page journal experience.
+description=[/list]
 description=
 description=[h2]Features[/h2]
 description=[list]
-description=[*]Four new journal items: black and brown variants, each with regular and spring-bound versions.
+description=[*]Four new journal items: black and brown variants, each with regular and spring-bound versions, all spawning in the same locations as the journal in the base game.
 description=[*]Custom journal UI with cover textures, inside-page textures, page numbers, and bottom-corner navigation arrows.
 description=[*]Two-page writing layout that matches the journal page artwork.
 description=[*]Whole-journal import and export using a readable text format.
@@ -20,23 +25,30 @@ description=The journal exports only pages that contain text to one file:
 description=[code]C:\Users\%username%\Zomboid\Lua\BetterJournal_Export.txt[/code]
 description=Import uses the same file and replaces the journal pages with the matching page blocks.
 description=
-description=[h2]Notes[/h2]
-description=[list]
-description=[*]Requires ElyonLib.
-description=[*]Made for Build 41.
-description=[*]Uses custom journal textures and a dedicated writing interface.
-description=[/list]
+description=[hr][/hr]
+description=[h1] Frequently Asked Question: [/h1]
+description=
+description=[h2] Is it compatible with Multiplayer? [/h2]
+description= Absolutely! Extensively tested and fully functional on MP servers.
+description=
+description=[h2] Does it work on existing saves? [/h2]
+description= Yes! You can enable it in mid-save, but new journals will only spawn in areas you haven't visited yet.
+description=
+description=[h2] Does it work for all game versions? [/h2]
+description= Only tested and working on the latest B41 game version.
 description=
 description=[hr][/hr]
+description=[i][b]Developer Note:[/b] This mod is in development, featuring the latest improvements and experimental features. While thoroughly tested, some features may be refined in future stable releases.[/i]
+description=
 description=This mod was commissioned by Kuma Khan from [b]Club Oasis[/b] community. I'm open to new commissions - contact me on Discord [b].ely0n[/b] or find me in the PZ Modding Discord.
 description=
 description=[url=https://discord.gg/asA9BuAasd] [img] https://raw.githubusercontent.com/eI1on/workshop_resources/main/workshop_images/Workshop_Desc_PZ_Modding_Disc.png [/img] [/url]
 description=[img] https://imgur.com/eZp8dXD.png [/img]
-description=[url=https://github.com/eI1on/pz-daily-rewards][img] https://raw.githubusercontent.com/eI1on/workshop_resources/main/workshop_images/Workshop_Desc_Github_Banner.png [/img][/url][url=https://ko-fi.com/ely0n][img] https://raw.githubusercontent.com/eI1on/workshop_resources/main/workshop_images/Workshop_Desc_Kofi.png [/img][/url]
+description=[url=https://github.com/eI1on/pz-better-journal][img] https://raw.githubusercontent.com/eI1on/workshop_resources/main/workshop_images/Workshop_Desc_Github_Banner.png [/img][/url][url=https://ko-fi.com/ely0n][img] https://raw.githubusercontent.com/eI1on/workshop_resources/main/workshop_images/Workshop_Desc_Kofi.png [/img][/url]
 description=[quote=author]
 description=This mod's permissions fall under TIS's policy [url=https://theindiestone.com/forums/index.php?/topic/2530-mod-permissions/] On Lockdown [/url]
 description=This mod cannot be modified by anyone else, for anything else, at all, ever. Even if the user disappears, they would much rather you didn't touch the fruits of their hard labour.
 description=[/quote]
 description=[url=http://theindiestone.com/forums/index.php/topic/2530-mod-permissions/?p=36479][img] https://raw.githubusercontent.com/eI1on/workshop_resources/main/mod_permissions_images/on_lockdown.png [/img][/url]
-tags=Build 41;Interface;Items;Misc;Multiplayer
+tags=Build 41;Interface;Items;Literature;Misc;Multiplayer;Realistic
 visibility=public
