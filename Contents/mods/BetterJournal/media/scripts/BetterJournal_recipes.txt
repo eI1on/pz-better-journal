@@ -1,0 +1,55 @@
+module BetterJournal
+{
+    imports
+    {
+        Base
+    }
+
+    recipe BJMakeJournalBlack
+    {
+        Journal,
+        LeatherStrips=10,
+        keep [Recipe.GetItemTypes.SewingNeedle],
+        Thread=5,
+
+        Result:JournalBlack,
+        Time:100.0,
+        Category:Survivalist,
+    }
+
+    recipe BJMakeJournalBrown
+    {
+        Journal,
+        LeatherStrips=10,
+        keep [Recipe.GetItemTypes.SewingNeedle],
+        Thread=5,
+
+        Result:JournalBrown,
+        Time:100.0,
+        Category:Survivalist,
+    }
+
+    recipe BJMakeSpringJournalBlack
+    {
+        Journal,
+        LeatherStrips=10,
+        keep [Recipe.GetItemTypes.SewingNeedle],
+        Thread=5,
+
+        Result:SpringJournalBlack,
+        Time:100.0,
+        Category:Survivalist,
+    }
+
+    recipe BJMakeSpringJournalBrown
+    {
+        Journal,
+        LeatherStrips=10,
+        keep [Recipe.GetItemTypes.SewingNeedle],
+        Thread=5,
+
+        Result:SpringJournalBrown,
+        Time:100.0,
+        Category:Survivalist,
+    }
+}

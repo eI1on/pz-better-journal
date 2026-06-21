@@ -1,0 +1,6 @@
+Recipe_EN = {
+    Recipe_BJMakeJournalBlack = "Craft Black Journal",
+    Recipe_BJMakeJournalBrown = "Craft Brown Journal",
+    Recipe_BJMakeSpringJournalBlack = "Craft Black Spiral Journal",
+    Recipe_BJMakeSpringJournalBrown = "Craft Brown Spiral Journal",
+}

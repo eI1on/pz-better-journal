@@ -1,0 +1,8 @@
+21/06/2026
+Hotfix #
+
+[list]
+[*] Added crafting recipes for all four Better Journal variants.
+[*] Journals can now be crafted using a vanilla Journal, ten Leather Strips, five uses of Thread, and a Needle.
+[*] Added localized crafting names for the regular and spiral-bound black and brown journals.
+[/list]

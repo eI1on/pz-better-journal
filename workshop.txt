@@ -12,6 +12,7 @@ description=
 description=[h2]Features[/h2]
 description=[list]
 description=[*]Four new journal items: black and brown variants, each with regular and spring-bound versions, all spawning in the same locations as the journal in the base game.
+description=[*]Craft any variant from a vanilla Journal, ten Leather Strips, a Needle, and five uses of Thread.
 description=[*]Custom journal UI with cover textures, inside-page textures, page numbers, and bottom-corner navigation arrows.
 description=[*]Two-page writing layout that matches the journal page artwork.
 description=[*]Whole-journal import and export using a readable text format.
