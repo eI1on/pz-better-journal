@@ -1,0 +1,12 @@
+[ ALERT_CONFIG ]
+link1 = Elyon's Kofi = https://steamcommunity.com/linkfilter/?u=https://ko-fi.com/ely0n,
+link2 = Workshop = https://steamcommunity.com/profiles/76561199033892043/myworkshopfiles/?appid=108600,
+link3 = Github = https://steamcommunity.com/linkfilter/?u=https://github.com/eI1on,
+link3 = Host Server = https://indifferentbroccoli.com/project-zomboid-server-hosting?fpr=elyon,
+[ ------ ]
+
+[ 06/21/24 Hotfix #a22ad31 ]
+- Added crafting recipes for all four Better Journal variants.
+- Journals can now be crafted using a vanilla Journal, ten Leather Strips, five uses of Thread, and a Needle.
+- Added localized crafting names for the regular and spiral-bound black and brown journals.
+[ ------ ]

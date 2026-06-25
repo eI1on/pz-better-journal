@@ -1,6 +1,6 @@
 version=1
 id=3723402329
-title=[B41] Better Journal
+title=[B41/B42] Better Journal
 description=[h1]Better Journal[/h1]
 description=A cleaner, more immersive journal system, made for players who want their written notes to feel like an actual survivor journal instead of a plain text box. You open journals from the items in-world; the reader and writer UI use [b]ElyonLib[/b] for theming and shared interface building blocks (this mod does not register a Dock Menu entry).
 description=
@@ -51,5 +51,5 @@ description=This mod's permissions fall under TIS's policy [url=https://theindie
 description=This mod cannot be modified by anyone else, for anything else, at all, ever. Even if the user disappears, they would much rather you didn't touch the fruits of their hard labour.
 description=[/quote]
 description=[url=http://theindiestone.com/forums/index.php/topic/2530-mod-permissions/?p=36479][img] https://raw.githubusercontent.com/eI1on/workshop_resources/main/mod_permissions_images/on_lockdown.png [/img][/url]
-tags=Build 41;Interface;Items;Literature;Misc;Multiplayer;Realistic
+tags=Build 41;Build 42;Interface;Items;Literature;Misc;Multiplayer;Realistic
 visibility=public

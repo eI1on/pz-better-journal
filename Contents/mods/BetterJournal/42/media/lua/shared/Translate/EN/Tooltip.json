@@ -1,0 +1,5 @@
+{
+    "Tooltip_BetterJournal_ExportJournal": "Exports all written journal pages to BetterJournal_Export.txt in the Zomboid/Lua user folder.",
+    "Tooltip_BetterJournal_ImportJournal": "Imports BetterJournal_Export.txt from the Zomboid/Lua user folder and replaces the journal pages.",
+    "Tooltip_BetterJournal_Font": "Changes the writing font for this journal."
+}

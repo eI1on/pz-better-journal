@@ -1,0 +1,78 @@
+module BetterJournal
+{
+    craftRecipe BJMakeJournalBlack
+    {
+        timedAction = Making,
+        time = 100,
+        Tags = AnySurfaceCraft,
+        category = Tailoring,
+        inputs
+        {
+            item 1 [Base.Journal] flags[Prop1],
+            item 10 [Base.LeatherStrips],
+            item 1 tags[base:sewingneedle] mode:keep,
+            item 5 tags[base:thread],
+        }
+        outputs
+        {
+            item 1 BetterJournal.JournalBlack,
+        }
+    }
+
+    craftRecipe BJMakeJournalBrown
+    {
+        timedAction = Making,
+        time = 100,
+        Tags = AnySurfaceCraft,
+        category = Tailoring,
+        inputs
+        {
+            item 1 [Base.Journal] flags[Prop1],
+            item 10 [Base.LeatherStrips],
+            item 1 tags[base:sewingneedle] mode:keep,
+            item 5 tags[base:thread],
+        }
+        outputs
+        {
+            item 1 BetterJournal.JournalBrown,
+        }
+    }
+
+    craftRecipe BJMakeSpringJournalBlack
+    {
+        timedAction = Making,
+        time = 100,
+        Tags = AnySurfaceCraft,
+        category = Tailoring,
+        inputs
+        {
+            item 1 [Base.Journal] flags[Prop1],
+            item 10 [Base.LeatherStrips],
+            item 1 tags[base:sewingneedle] mode:keep,
+            item 5 tags[base:thread],
+        }
+        outputs
+        {
+            item 1 BetterJournal.SpringJournalBlack,
+        }
+    }
+
+    craftRecipe BJMakeSpringJournalBrown
+    {
+        timedAction = Making,
+        time = 100,
+        Tags = AnySurfaceCraft,
+        category = Tailoring,
+        inputs
+        {
+            item 1 [Base.Journal] flags[Prop1],
+            item 10 [Base.LeatherStrips],
+            item 1 tags[base:sewingneedle] mode:keep,
+            item 5 tags[base:thread],
+        }
+        outputs
+        {
+            item 1 BetterJournal.SpringJournalBrown,
+        }
+    }
+}

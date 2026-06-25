@@ -1,0 +1,7 @@
+name=Better Journal
+poster=poster.png
+id=BetterJournal
+description=Adds immersive textured journals with two-page writing, ink colors, font selection, page navigation, and whole-journal import/export.
+require=ElyonLib
+tags=Build 42,Misc,Multiplayer,Interface
+versionMin=42.0

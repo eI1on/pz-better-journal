@@ -1,0 +1,22 @@
+[ ALERT_CONFIG ]
+link1 = Elyon's Kofi = https://steamcommunity.com/linkfilter/?u=https://ko-fi.com/ely0n,
+link2 = Workshop = https://steamcommunity.com/profiles/76561199033892043/myworkshopfiles/?appid=108600,
+link3 = Github = https://steamcommunity.com/linkfilter/?u=https://github.com/eI1on,
+link3 = Host Server = https://indifferentbroccoli.com/project-zomboid-server-hosting?fpr=elyon,
+[ ------ ]
+
+[ 06/21/24 Hotfix #a22ad31 ]
+- Added crafting recipes for all four Better Journal variants.
+- Moved the journal crafting recipes to the shared common folder so both supported asset trees can use the same recipe definitions.
+- Journals can be crafted using a vanilla Journal, ten Leather Strips, five uses of Thread, and a Needle.
+- Added localized crafting names for the regular and spiral-bound black and brown journals.
+[ ------ ]
+
+[ 06/25/24 B42 Rewrite  ]
+- Rebuilt the journal window for Build 42 while preserving the textured cover-first journal flow.
+- Integrated the custom journal with the vanilla Build 42 write/read timed action.
+- Updated the writing panel to use exact left and right page text areas, bottom page numbers, and inward page navigation arrows.
+- Added per-page ink selection for both pages, including Build 42 green pen support.
+- Kept the controls panel on a fixed readable UI font while the font selector changes only the journal writing font.
+- Kept whole-journal import/export using the clean [Page N] block format.
+[ ------ ]

@@ -1,8 +1,21 @@
 21/06/2026
-Hotfix #
+Hotfix #a22ad31
 
 [list]
 [*] Added crafting recipes for all four Better Journal variants.
-[*] Journals can now be crafted using a vanilla Journal, ten Leather Strips, five uses of Thread, and a Needle.
+[*] Moved the journal crafting recipes to the shared common folder so the duplicated B41/B42 assets can use the same recipe definitions.
+[*] Journals can be crafted using a vanilla Journal, ten Leather Strips, five uses of Thread, and a Needle.
 [*] Added localized crafting names for the regular and spiral-bound black and brown journals.
+[/list]
+
+25/06/2026
+B42 Rewrite
+
+[list]
+[*] Rebuilt the journal window for Build 42 while preserving the textured cover-first journal flow.
+[*] Integrated the custom journal with the vanilla Build 42 write/read timed action.
+[*] Updated the writing panel with exact left and right page text areas, bottom page numbers, and inward page navigation arrows.
+[*] Added per-page ink selection for both pages, including Build 42 green pen support.
+[*] Kept the controls panel on a fixed readable UI font while the font selector changes only the journal writing font.
+[*] Kept whole-journal import/export using the clean [Page N] block format.
 [/list]
